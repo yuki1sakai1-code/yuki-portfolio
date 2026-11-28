@@ -764,6 +764,18 @@
       max-width: 640px;
     }
 
+    /* 広い画面: 文章・情報パネルを画像手前まで広げ、画像との間隔を左余白(約90px)に揃える */
+    @media (min-width:981px) {
+      .hero p.pitch {
+        max-width: none;
+        font-size: clamp(17px, 1vw, 20px);
+      }
+
+      .hero .meta-panel {
+        max-width: none;
+      }
+    }
+
     .meta-item {
       padding: 16px 18px;
       border-right: 1px solid var(--line);
