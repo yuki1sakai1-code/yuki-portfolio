@@ -1719,7 +1719,10 @@
       gap: 28px;
       overflow-x: auto;
       scroll-snap-type: x mandatory;
-      padding: 4px 4px 20px;
+      /* 角のブラケット装飾(-8px)がoverflowで切れないよう余白を確保 */
+      padding: 12px 12px 20px;
+      margin: -8px -8px 0;
+      scroll-padding-left: 12px;
       scrollbar-width: none;
       -ms-overflow-style: none;
     }
